@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "graphify",
+  "version": "1.0.0",
+  "description": "Understand your codebase with Graphify's code knowledge graph: find definitions, trace callers, check the impact of changes, and recall team decisions.",
+  "author": {
+    "name": "Graphify Labs",
+    "url": "https://graphify.com",
+    "email": "support@graphify.com"
+  },
+  "homepage": "https://graphify.com/integrations/kiro",
+  "repository": "https://github.com/Graphify-Labs/kiro-mcp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "graphify",
+    "code graph",
+    "call graph",
+    "callers",
+    "code impact",
+    "dependencies",
+    "refactoring"
+  ]
+}
